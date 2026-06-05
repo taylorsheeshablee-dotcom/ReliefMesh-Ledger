@@ -1,0 +1,1 @@
+export const assetPlan = { code: "RELIEF_LOGISTICS", issuer: process.env.NEXT_PUBLIC_ASSET_ISSUER ?? 'GTEST_ASSET_ISSUER_REPLACE_ME', contract: process.env.NEXT_PUBLIC_ASSET_CONTRACT ?? 'CTEST_SAC_CONTRACT_REPLACE_ME', note: "Relief goods stay as signed inventory state; verified delivery can trigger PHPC or USDC logistics reimbursement through SAC." };

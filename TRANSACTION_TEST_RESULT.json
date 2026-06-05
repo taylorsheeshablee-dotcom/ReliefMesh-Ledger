@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "network": "stellar:testnet",
+  "project": "07-disaster-relief-goods-tra",
+  "hash": "ffff642c917d2dc9418896188a2f724b478f40b27f4ac9e4136e1efeb7c238db",
+  "ledger": 2932963,
+  "source": "GBUQQYILRMZW2OUJWRDZROJAEA6RAXBKMEX7GDICQI42YXGMHCG3JE3O",
+  "destination": "GD66SDORIXI7E4DSZTDUQWZ65FWB6VH35HZWWW3FPLJN4HOCAQRHVIHN",
+  "amount": "1 XLM",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/ffff642c917d2dc9418896188a2f724b478f40b27f4ac9e4136e1efeb7c238db",
+  "testedAt": "2026-06-05T16:20:53.799Z"
+}

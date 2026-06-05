@@ -1,0 +1,1 @@
+export const zkPolicy = { statement: "Private household-need proofs can help prioritize distribution without publishing sensitive family details.", nullifierProtection: true, capabilityGate: 'Check CAP-0059/CAP-0074/CAP-0075 support on the target network before production use.' };
